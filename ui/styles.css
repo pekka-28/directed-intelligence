@@ -1,0 +1,113 @@
+﻿:root {
+  --bg: #f4f5f7;
+  --panel: #ffffff;
+  --ink: #17202a;
+  --muted: #5d6d7e;
+  --accent: #0f766e;
+  --border: #d0d7de;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 20% 0%, #e6fffa 0%, var(--bg) 45%);
+}
+
+.hero {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(120deg, #d9f99d, #99f6e4);
+}
+.hero h1 { margin: 0; font-size: 1.5rem; }
+.topnav { margin-top: 0.5rem; display:flex; gap:0.8rem; }
+.topnav a { color: #0b4f4a; font-weight: 600; text-decoration: none; }
+.topnav a:hover { text-decoration: underline; }
+
+.single {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+}
+.panel h2 { margin-top: 0; font-size: 1.1rem; }
+
+.search-panel input,
+.ingest-panel input,
+.ingest-panel textarea {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-top: 0.25rem;
+}
+
+.ingest-panel label { display: block; margin-bottom: 0.6rem; }
+.ingest-panel button {
+  border: 1px solid var(--accent);
+  background: #f0fdfa;
+  color: #134e4a;
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+  margin-right: 0.4rem;
+}
+
+.stage[hidden] { display: none; }
+
+.search-results {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.result-link {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  padding: 0.6rem 0.7rem;
+  text-decoration: none;
+  color: inherit;
+}
+.result-link:hover { border-color: var(--accent); background: #f0fdfa; }
+
+.meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 0.75rem;
+}
+
+.turn-list { display: grid; gap: 0.65rem; }
+.turn-item {
+  border-left: 3px solid #d1fae5;
+  padding-left: 0.6rem;
+}
+.turn-item .speaker {
+  display: block;
+  font-weight: 700;
+  color: #134e4a;
+  margin-bottom: 0.15rem;
+}
+
+.payload {
+  margin: 0;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  background: #f8fafc;
+  padding: 0.75rem;
+  white-space: pre-wrap;
+}

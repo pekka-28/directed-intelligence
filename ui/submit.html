@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Submit – Directed intelligence</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Submit – Directed intelligence</h1>
+    <nav class="topnav">
+      <a href="./search.html">Search</a>
+    </nav>
+  </header>
+
+  <main class="single">
+    <section class="panel ingest-panel">
+      <h2>Submission intake</h2>
+      <form id="submit-form">
+        <label>Conversation location
+          <input id="conversation-location" type="url" placeholder="https://chatgpt.com/share/..." required />
+        </label>
+
+        <div id="metadata-stage" class="stage" hidden>
+          <label>Title
+            <input id="meta-title" type="text" />
+          </label>
+          <label>Tags (comma separated)
+            <input id="meta-tags" type="text" />
+          </label>
+          <label>Preservation intent description (optional)
+            <textarea id="meta-description" rows="5" placeholder="Why should this conversation be preserved for long-term curation?"></textarea>
+          </label>
+        </div>
+
+        <button id="fetch-button" type="button">Fetch</button>
+        <button id="submit-button" type="submit" hidden>Submit</button>
+      </form>
+
+      <p id="submit-status" class="meta"></p>
+      <pre id="submit-payload" class="payload"></pre>
+    </section>
+  </main>
+
+  <script src="./submit.js"></script>
+</body>
+</html>

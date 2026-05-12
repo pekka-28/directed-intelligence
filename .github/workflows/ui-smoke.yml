@@ -1,0 +1,24 @@
+﻿name: ui-smoke
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Start static server
+        run: |
+          python -m http.server 8000 --directory . &
+          sleep 2
+
+      - name: Smoke check UI
+        run: |
+          curl -f http://127.0.0.1:8000/ui/search.html | grep -i "Search - Directed intelligence"
+          curl -f http://127.0.0.1:8000/ui/submit.html | grep -i "Submit - Directed intelligence"
+          curl -f http://127.0.0.1:8000/corpus/index.json > /dev/null

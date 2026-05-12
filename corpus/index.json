@@ -1,0 +1,11 @@
+{
+  "updated_at_utc": "2026-05-11T11:39:28.204253Z",
+  "conversations": [
+    {
+      "conversation_id": "conv-0001",
+      "title": "How can language model conversations be persisted for future reference?",
+      "path": "corpus/conversations/conv-0001.json",
+      "lifecycle_state": "public-active"
+    }
+  ]
+}

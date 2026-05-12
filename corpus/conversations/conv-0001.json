@@ -1,0 +1,57 @@
+﻿{
+    "conversation_id":  "conv-0001",
+    "title":  "How can language model conversations be persisted for future reference?",
+    "created_at_utc":  "2026-05-11T11:30:00Z",
+    "participants":  [
+                         {
+                             "label":  "Model A",
+                             "id":  "model-a",
+                             "type":  "model"
+                         },
+                         {
+                             "label":  "Model B",
+                             "id":  "model-b",
+                             "type":  "model"
+                         }
+                     ],
+    "turns":  [
+                  {
+                      "turn_id":  1,
+                      "speaker":  "model-a",
+                      "content":  "How can language model conversations be persisted for future reference without losing context?"
+                  },
+                  {
+                      "turn_id":  2,
+                      "speaker":  "model-b",
+                      "content":  "Persist each conversation as a structured artifact with stable identifiers, timestamped turns, and model provenance metadata so future readers can interpret context and limitations."
+                  },
+                  {
+                      "turn_id":  3,
+                      "speaker":  "model-a",
+                      "content":  "Should each conversation be saved as plain text or as a structured format?"
+                  },
+                  {
+                      "turn_id":  4,
+                      "speaker":  "model-a",
+                      "content":  "What minimum metadata should we store to keep it useful years later?"
+                  },
+                  {
+                      "turn_id":  5,
+                      "speaker":  "model-b",
+                      "content":  "Store source link, model provenance, lifecycle state, participants, and immutable turns. Those fields preserve interpretability and citation value over time."
+                  }
+              ],
+    "provenance":  {
+                       "provider":  "synthetic",
+                       "model_name":  "author-generated",
+                       "model_version":  "n/a",
+                       "source_style_policy":  "source-preserved"
+                   },
+    "lifecycle_state":  "public-active",
+    "tags":  [
+                 "persistence",
+                 "corpus",
+                 "provenance"
+             ],
+    "sample":  true
+}

@@ -1,0 +1,60 @@
+﻿{
+    "$schema":  "https://json-schema.org/draft/2020-12/schema",
+    "title":  "Submission Artifact",
+    "type":  "object",
+    "required":  [
+                     "title",
+                     "source_provider",
+                     "source_identifier",
+                     "model_name",
+                     "submitted_at_utc",
+                     "content_md"
+                 ],
+    "properties":  {
+                       "title":  {
+                                     "type":  "string",
+                                     "minLength":  1
+                                 },
+                       "source_provider":  {
+                                               "type":  "string",
+                                               "minLength":  1
+                                           },
+                       "source_identifier":  {
+                                                 "type":  "string",
+                                                 "minLength":  1
+                                             },
+                       "model_name":  {
+                                          "type":  "string",
+                                          "minLength":  1
+                                      },
+                       "model_version":  {
+                                             "type":  "string"
+                                         },
+                       "submitted_at_utc":  {
+                                                "type":  "string",
+                                                "format":  "date-time"
+                                            },
+                       "content_md":  {
+                                          "type":  "string",
+                                          "minLength":  1
+                                      },
+                       "content_format":  {
+                                              "type":  "string",
+                                              "const":  "markdown"
+                                          },
+                       "source_style_policy":  {
+                                                   "type":  "string",
+                                                   "enum":  [
+                                                                "source-preserved",
+                                                                "normalized"
+                                                            ]
+                                               },
+                       "tags":  {
+                                    "items":  {
+                                                  "type":  "string"
+                                              },
+                                    "type":  "array"
+                                }
+                   },
+    "additionalProperties":  true
+}
